@@ -2,7 +2,8 @@
 
 **FlowState Analytics** is a modern, high-performance screen time tracker built with Python and Qt. It helps you track your digital habits, visualize your productivity, and maintain focus with a built-in Pomodoro timer.
 
-![Dashboard Preview](https://via.placeholder.com/800x450?text=FlowState+Dashboard) 
+<img src="assets/Screenshot 2026-01-22 011522.png" width="800">
+
 *(Replace with actual screenshot)*
 ## ✨ Features
 
