@@ -4,7 +4,6 @@
 
 ![Dashboard Preview](https://via.placeholder.com/800x450?text=FlowState+Dashboard) 
 *(Replace with actual screenshot)*
-
 ## ✨ Features
 
 - **📊 Real-time Dashboard**: Track active time, productivity scores, and application usage.
@@ -19,8 +18,8 @@
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/yourusername/flowstate-analytics.git
-    cd flowstate-analytics
+    git clone https://github.com/Vaggiri/pc-screen-time-analyzer.git
+    cd pc-screen-time-analyzer
     ```
 
 2.  **Install Dependencies**
